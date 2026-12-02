@@ -1,0 +1,3 @@
+# Generation logs are your own data; the skill writes them locally.
+scene-writer/runs/
+.DS_Store
